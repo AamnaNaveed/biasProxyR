@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use biasProxyR in your research, please cite it as below."
+title: "biasProxyR: Sampling Effort Proxies for Species Distribution Models"
+version: 0.1.1
+date-released: 2026-12-28
+doi: 10.32614/CRAN.package.biasProxyR
+url: https://github.com/AamnaNaveed/biasProxyR
+repository-code: https://github.com/AamnaNaveed/biasProxyR
+authors:
+  - family-names: Naveed
+    given-names: Aamna
+    orcid: https://orcid.org/0009-0001-3371-1066
+    email: naamna588@gmail.com
+license: MIT
