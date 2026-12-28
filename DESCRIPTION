@@ -1,25 +1,26 @@
 Package: biasProxyR
-Title: 'Sampling Effort Proxies' for 'Species Distribution Models'
-Version: 0.1.0
+Title: Sampling Effort Proxies for Species Distribution Models
+Version: 0.1.1
 Authors@R: 
     person("Aamna", "Naveed", , "naamna588@gmail.com", role = c("aut", "cre"),
            comment = c(ORCID = "0009-0001-3371-1066"))
-Description: Addresses geographic sampling bias in 'Species Distribution 
-    Models' (SDMs) for data-poor regions. It generates sampling effort 
-    proxies using open-source infrastructure data, allowing researchers to 
-    sample bias-aware background points. This prevents models from learning 
-    sampling artifacts instead of true ecological niches. The spatial data 
-    processing relies on methods described in 'Hijmans' (2025) 
-    <doi:10.32614/CRAN.package.terra> and 'Pebesma' (2018) 
-    <doi:10.32614/CRAN.package.sf>.
+Description: Addresses geographic sampling bias in species distribution
+    models (SDMs) for data-poor regions by generating sampling effort
+    proxies from open infrastructure data to enable bias-aware background
+    sampling. Spatial workflows build on terra (Hijmans, 2025,
+    <doi:10.32614/CRAN.package.terra>) and sf (Pebesma, 2018,
+    <doi:10.32614/CRAN.package.sf>).
 License: MIT + file LICENSE
-URL: https://github.com/AamnaNaveed/biasProxyR, https://CRAN.R-project.org/package=biasProxyR, https://aamnanaveed.github.io/biasProxyR/
+URL: https://github.com/AamnaNaveed/biasProxyR,
+    https://github.com/AamnaNaveed,
+    https://CRAN.R-project.org/package=biasProxyR,
+    https://aamnanaveed.github.io/biasProxyR/
 BugReports: https://github.com/AamnaNaveed/biasProxyR/issues
 Encoding: UTF-8
 Roxygen: list(markdown = TRUE)
 Depends: R (>= 4.1.0)
 VignetteBuilder: knitr
-Imports: 
+Imports:
     osmdata,
     rnaturalearth,
     sf,
