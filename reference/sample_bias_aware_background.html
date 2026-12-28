@@ -11,7 +11,7 @@ the estimated sampling effort."></head><body>
 
     <a class="navbar-brand me-2" href="../index.html">biasProxyR</a>
 
-    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.0</small>
+    <small class="nav-text text-muted me-auto" data-bs-toggle="tooltip" data-bs-placement="bottom" title="">0.1.1</small>
 
 
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbar" aria-controls="navbar" aria-expanded="false" aria-label="Toggle navigation">
@@ -78,8 +78,18 @@ the estimated sampling effort.</p>
 <span class="r-in"><span>  <span class="op">}</span><span class="op">)</span></span></span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> Downloading border for Luxembourg...</span>
 <span class="r-msg co"><span class="r-pr">#&gt;</span> Downloading major road network (this may take a minute)...</span>
-<span class="r-msg co"><span class="r-pr">#&gt;</span> Waiting 14.9998407363892 seconds</span>
-<span class="r-out co"><span class="r-pr">#&gt;</span> Error in httr2::req_perform(req) : HTTP 502 Bad Gateway.</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Creating raster grid...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Rasterizing roads...</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Calculating distance to nearest road...</span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>GDAL Message 1: Pixels not square, distances will be inaccurate.</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Done! Effort surface generated.</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Sampling 10 bias-aware background points...</span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>[spatSample] fewer cells returned than requested</span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>no non-missing arguments to min; returning Inf</span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>no non-missing arguments to min; returning Inf</span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>no non-missing arguments to max; returning -Inf</span>
+<span class="r-wrn co"><span class="r-pr">#&gt;</span> <span class="warning">Warning: </span>no non-missing arguments to max; returning -Inf</span>
+<span class="r-msg co"><span class="r-pr">#&gt;</span> Sampling complete.</span>
 <span class="r-in"><span><span class="co"># }</span></span></span>
 </code></pre></div>
     </div>

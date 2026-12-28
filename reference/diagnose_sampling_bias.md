@@ -35,7 +35,21 @@ A list containing the bias score (percentage) and a diagnostic message.
   })
 #> Downloading border for Luxembourg...
 #> Downloading major road network (this may take a minute)...
-#> Waiting 14.9997501373291 seconds
-#> Error in httr2::req_perform(req) : HTTP 502 Bad Gateway.
+#> Creating raster grid...
+#> Rasterizing roads...
+#> Calculating distance to nearest road...
+#> Warning: GDAL Message 1: Pixels not square, distances will be inaccurate.
+#> Done! Effort surface generated.
+#> Sampling 10 bias-aware background points...
+#> Warning: [spatSample] fewer cells returned than requested
+#> Warning: no non-missing arguments to min; returning Inf
+#> Warning: no non-missing arguments to min; returning Inf
+#> Warning: no non-missing arguments to max; returning -Inf
+#> Warning: no non-missing arguments to max; returning -Inf
+#> Sampling complete.
+#> Extracting effort values at occurrence points...
+#> Warning: [SpatVector from sf] empty SpatVector
+#> DIAGNOSTIC: NaN% of points fall in top 25% most accessible areas.
+#> Error in if (bias_score > 75) { : missing value where TRUE/FALSE needed
 # }
 ```
