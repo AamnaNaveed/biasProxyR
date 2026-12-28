@@ -8,16 +8,19 @@
 ## Citation
 
 Source:
-[`DESCRIPTION`](https://github.com/AamnaNaveed/biasProxyR/blob/main/DESCRIPTION)
+[`inst/CITATION`](https://github.com/AamnaNaveed/biasProxyR/blob/main/inst/CITATION)
 
 Naveed A (2026). *biasProxyR: Sampling Effort Proxies for Species
-Distribution Models*. R package version 0.1.1,
-<https://github.com/AamnaNaveed/biasProxyR>.
+Distribution Models*.
+[doi:10.32614/CRAN.package.biasProxyR](https://doi.org/10.32614/CRAN.package.biasProxyR).
+R package version 0.1.1,
+<https://CRAN.R-project.org/package=biasProxyR>.
 
     @Manual{,
       title = {biasProxyR: Sampling Effort Proxies for Species Distribution Models},
       author = {Aamna Naveed},
       year = {2026},
       note = {R package version 0.1.1},
-      url = {https://github.com/AamnaNaveed/biasProxyR},
+      url = {https://CRAN.R-project.org/package=biasProxyR},
+      doi = {10.32614/CRAN.package.biasProxyR},
     }
