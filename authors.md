@@ -8,7 +8,7 @@
 ## Citation
 
 Source:
-[`inst/CITATION`](https://github.com/AamnaNaveed/biasProxyR/blob/main/inst/CITATION)
+[`inst/CITATION`](https://github.com/AamnaNaveed/biasProxyR/blob/v0.1.1/inst/CITATION)
 
 Naveed A (2026). *biasProxyR: Sampling Effort Proxies for Species
 Distribution Models*.
