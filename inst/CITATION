@@ -1,0 +1,15 @@
+bibentry(
+  bibtype = "Manual",
+  title   = "biasProxyR: Sampling Effort Proxies for Species Distribution Models",
+  author  = person(
+    given = "Aamna",
+    family = "Naveed",
+    email = "naamna588@gmail.com",
+    role = c("aut", "cre"),
+    comment = c(ORCID = "0009-0001-3371-1066")
+  ),
+  year    = "2026",
+  note    = "R package version 0.1.1",
+  url     = "https://CRAN.R-project.org/package=biasProxyR",
+  doi     = "10.32614/CRAN.package.biasProxyR"
+)
