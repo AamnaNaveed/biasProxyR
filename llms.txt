@@ -32,14 +32,14 @@ when target-group data are unavailable.
 
 ## Core Functions
 
-- [`generate_effort_surface()`](https://aamnanaveed.github.io/biasProxyR/reference/generate_effort_surface.md):
+- [`generate_effort_surface()`](reference/generate_effort_surface.md):
   Downloads road network data via OpenStreetMap (`osmdata`) for a given
   country and builds a raster representing relative human sampling
   effort.
-- [`sample_bias_aware_background()`](https://aamnanaveed.github.io/biasProxyR/reference/sample_bias_aware_background.md):
+- [`sample_bias_aware_background()`](reference/sample_bias_aware_background.md):
   Samples background points for SDMs proportionally to the effort
   surface.
-- [`diagnose_sampling_bias()`](https://aamnanaveed.github.io/biasProxyR/reference/diagnose_sampling_bias.md):
+- [`diagnose_sampling_bias()`](reference/diagnose_sampling_bias.md):
   Plots occurrence points over the effort surface and calculates a bias
   correlation score to flag severe sampling skew.
 
@@ -111,16 +111,15 @@ MIT © Aamna Naveed
 
 ## All functions
 
-- [`diagnose_sampling_bias()`](https://aamnanaveed.github.io/biasProxyR/reference/diagnose_sampling_bias.md)
-  : Diagnose Sampling Bias in Occurrence Data
-- [`generate_effort_surface()`](https://aamnanaveed.github.io/biasProxyR/reference/generate_effort_surface.md)
-  : Generate a Sampling Effort Proxy Surface
-- [`sample_bias_aware_background()`](https://aamnanaveed.github.io/biasProxyR/reference/sample_bias_aware_background.md)
-  : Sample Bias-Aware Background Points
+- [`diagnose_sampling_bias()`](diagnose_sampling_bias.md) : Diagnose
+  Sampling Bias in Occurrence Data
+- [`generate_effort_surface()`](generate_effort_surface.md) : Generate a
+  Sampling Effort Proxy Surface
+- [`sample_bias_aware_background()`](sample_bias_aware_background.md) :
+  Sample Bias-Aware Background Points
 
 # Articles
 
 ### All vignettes
 
-- [Getting Started with
-  biasProxyR](https://aamnanaveed.github.io/biasProxyR/articles/biasProxyR-intro.md):
+- [Getting Started with biasProxyR](biasProxyR-intro.md):

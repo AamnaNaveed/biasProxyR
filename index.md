@@ -32,14 +32,14 @@ when target-group data are unavailable.
 
 ## Core Functions
 
-- [`generate_effort_surface()`](https://aamnanaveed.github.io/biasProxyR/reference/generate_effort_surface.md):
+- [`generate_effort_surface()`](reference/generate_effort_surface.md):
   Downloads road network data via OpenStreetMap (`osmdata`) for a given
   country and builds a raster representing relative human sampling
   effort.
-- [`sample_bias_aware_background()`](https://aamnanaveed.github.io/biasProxyR/reference/sample_bias_aware_background.md):
+- [`sample_bias_aware_background()`](reference/sample_bias_aware_background.md):
   Samples background points for SDMs proportionally to the effort
   surface.
-- [`diagnose_sampling_bias()`](https://aamnanaveed.github.io/biasProxyR/reference/diagnose_sampling_bias.md):
+- [`diagnose_sampling_bias()`](reference/diagnose_sampling_bias.md):
   Plots occurrence points over the effort surface and calculates a bias
   correlation score to flag severe sampling skew.
 
